@@ -1,0 +1,16 @@
+const FISH_SCALE = 1.5;
+const fish = { x: 0, y: 0, velocityY:  0, angle: 0 );
+const pointer = { velocityX: 0, velocityY: 0};
+
+function update(delta){
+   const pointerSpeed = Math.hypot(pointer.velocityX, pointer.velocityY)
+   const fastMovement = Math.min(Math.max(pointerSpeed - 12,0) / 16,1
+   const trial distance =
+Math.min(pointerSpeed / 6,1)*
+(34 + pointerSpeed * 0.22)
+(1 - fastMovement * 0.55);
+}
+
+function triggerMovement(){
+biteTimer = 24;
+}
